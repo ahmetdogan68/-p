@@ -1399,6 +1399,96 @@ http://07falcontr.com:8080/x3ulkusinanoba43/gNR4DyD4QXsp/627902
 http://07falcontr.com:8080/x3ulkusinanoba43/gNR4DyD4QXsp/627903
 #EXTINF:-1  tvg-name="TR | TABii SPOR 7 HD" tvg-logo="http://bluelogo8991.duckdns.org:2095/LOGO.YENI/TR/TABII/7.png" group-title="🟩◆  TABii SPOR ⚽",TR | TABii SPOR 7 HD
 http://07falcontr.com:8080/x3ulkusinanoba43/gNR4DyD4QXsp/627904
+#EXTINF:-1 tvg-id="1515887" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",21.12.2026 - Trabzonspor 0-1 Kocaelispor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_ts_koca_16h_21ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515880" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515880.jpg" group-title="🟩◆ GOLLER ⭕",20.12.2026 - Beşiktaş 3-0 Çaykur Rizespor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_bjk_rize_16h_20ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515886" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515886.jpg" group-title="🟩◆ GOLLER ⭕",20.12.2026 - Samsunspor 1-1 Gaziantep FK
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_sam_gazi_20ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515882" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515882.jpg" group-title="🟩◆ GOLLER ⭕",20.12.2026 - Gençlerbirliği 2-1 Arca Çorum FK
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_genc_cor_20ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515881" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515881.jpg" group-title="🟩◆ GOLLER ⭕",19.12.2026 - Galatasaray 1-1 Corendon Alanyaspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_gs_ala_19ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515883" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515883.jpg" group-title="🟩◆ GOLLER ⭕",19.12.2026 - İstanbul Başakşehir 1-1 Erzurumspor FK
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_bas_erz_19ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515885" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515885.jpg" group-title="🟩◆ GOLLER ⭕",19.12.2026 - Tümosan Konyaspor 1-0 Eyüpspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_kon_eyup_16h_19ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515879" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515879.jpg" group-title="🟩◆ GOLLER ⭕",18.12.2026 - Amed Sportif Faaliyetler 3-0 Göztepe
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_amed_goz_16h_18ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515884" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515884.jpg" group-title="🟩◆ GOLLER ⭕",18.12.2026 - Kasımpaşa 0-0 Fenerbahçe
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_16_kas_fb_16h_18ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515875" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",14.12.2026 - Gaziantep FK 1-3 Beşiktaş
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_gazi_bjk_15h_14ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515874" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515874.jpg" group-title="🟩◆ GOLLER ⭕",13.12.2026 - Fenerbahçe 3-1 Trabzonspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_fb_ts_15h_v2_13ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515871" tvg-logo="https://media02.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",13.12.2026 - Çaykur Rizespor 2-0 İstanbul Başakşehir
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_rize_bas_15h_13ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515876" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515876.jpg" group-title="🟩◆ GOLLER ⭕",13.12.2026 - Göztepe 3-1 Tümosan Konyaspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_goz_kon_15h_13ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515877" tvg-logo="https://media02.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",13.12.2026 - Kocaelispor 2-1 Gençlerbirliği
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_koca_genc_13ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515873" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",12.12.2026 - Eyüpspor 0-4 Galatasaray
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_eyup_gs_15h_v2_12ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515870" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515870.jpg" group-title="🟩◆ GOLLER ⭕",12.12.2026 - Corendon Alanyaspor 1-2 Samsunspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_ala_sam_15h_v2_12ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515872" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515872.jpg" group-title="🟩◆ GOLLER ⭕",12.12.2026 - Erzurumspor FK 0-1 Kasımpaşa
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_erz_kas_12ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515878" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515878.jpg" group-title="🟩◆ GOLLER ⭕",11.12.2026 - Arca Çorum FK 0-4 Amed Sportif Faaliyetler
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_15_cor_amed_11ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515867" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515867.jpg" group-title="🟩◆ GOLLER ⭕",07.12.2026 - Kasımpaşa 1-1 Göztepe
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_kas_goz_7ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515869" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515869.jpg" group-title="🟩◆ GOLLER ⭕",06.12.2026 - Trabzonspor 3-0 Arca Çorum FK
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_ts_cor_14h_6ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515862" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515862.jpg" group-title="🟩◆ GOLLER ⭕",06.12.2026 - Beşiktaş 6-2 Samsunspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_bjk_sam_v2_7ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515865" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515865.jpg" group-title="🟩◆ GOLLER ⭕",06.12.2026 - Gençlerbirliği 0-0 Eyüpspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_genc_eyup_14h_6ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515863" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",06.12.2026 - Erzurumspor FK 2-2 Kocaelispor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_erz_koca_6ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515866" tvg-logo="https://media03.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",05.12.2026 - İstanbul Başakşehir 2-2 Fenerbahçe
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_bas_fb_14h_5ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515861" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",05.12.2026 - Amed Sportif Faaliyetler 1-1 Corendon Alanyaspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_amed_ala_14h_5ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515868" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515868.jpg" group-title="🟩◆ GOLLER ⭕",05.12.2026 - Tümosan Konyaspor 2-0 Gaziantep FK
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_kon_gazi_5ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515864" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",04.12.2026 - Galatasaray 3-2 Çaykur Rizespor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_14_gs_rize_14h_4ara_ip&secure=1
+#EXTINF:-1 tvg-id="1515853" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515853.jpg" group-title="🟩◆ GOLLER ⭕",30.11.2026 - Beşiktaş 1-1 Galatasaray
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_bjk_gs_30kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515858" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515858.jpg" group-title="🟩◆ GOLLER ⭕",30.11.2026 - Göztepe 0-1 Trabzonspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_gozz_ts_13h_30kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515856" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515856.jpg" group-title="🟩◆ GOLLER ⭕",29.11.2026 - Fenerbahçe 3-0 Erzurumspor FK
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_fb_erz_13h_29kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515855" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",29.11.2026 - Eyüpspor 1-5 İstanbul Başakşehir
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_eyup_bas_13h_29kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515860" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515860.jpg" group-title="🟩◆ GOLLER ⭕",29.11.2026 - Arca Çorum FK 0-1 Kocaelispor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_cor_koca_29kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515857" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515857.jpg" group-title="🟩◆ GOLLER ⭕",28.11.2026 - Gaziantep FK 1-2 Amed Sportif Faaliyetler
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_ant_amed_28kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515859" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515859.jpg" group-title="🟩◆ GOLLER ⭕",28.11.2026 - Samsunspor 3-1 Gençlerbirliği
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_sam_genc_28kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515852" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515852.jpg" group-title="🟩◆ GOLLER ⭕",27.11.2026 - Corendon Alanyaspor 1-2 Tümosan Konyaspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_ala_kon_13h_27kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515854" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515854.jpg" group-title="🟩◆ GOLLER ⭕",27.11.2026 - Çaykur Rizespor 3-2 Kasımpaşa
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_13_riza_kas_13h_27kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515847" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515847.jpg" group-title="🟩◆ GOLLER ⭕",23.11.2026 - İstanbul Başakşehir 4-2 Arca Çorum FK
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_bas_cor_23kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515851" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515851.jpg" group-title="🟩◆ GOLLER ⭕",22.11.2026 - Trabzonspor 1-0 Eyüpspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_ts_eyup_22kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515848" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515848.jpg" group-title="🟩◆ GOLLER ⭕",22.11.2026 - Kasımpaşa 2-1 Corendon Alanyaspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_kas_ala_12h_22kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515850" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515850.jpg" group-title="🟩◆ GOLLER ⭕",22.11.2026 - Tümosan Konyaspor 2-4 Beşiktaş
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_kon_bjk_22kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515844" tvg-logo="https://media02.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",22.11.2026 - Erzurumspor FK 0-1 Göztepe
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_erz_goz_12h_22kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515849" tvg-logo="https://media01.tr.beinsports.com/img/highlights/ozet.jpg" group-title="🟩◆ GOLLER ⭕",21.11.2026 - Kocaelispor 2-2 Fenerbahçe
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_koca_fb_21kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515843" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515843.jpg" group-title="🟩◆ GOLLER ⭕",21.11.2026 - Amed Sportif Faaliyetler 0-2 Çaykur Rizespor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_amed_rize_21kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515845" tvg-logo="https://media03.tr.beinsports.com/img/highlights/1515845.png" group-title="🟩◆ GOLLER ⭕",21.11.2026 - Galatasaray 2-1 Samsunspor
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_gs_sam_21kas_ip&secure=1
+#EXTINF:-1 tvg-id="1515846" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515846.jpg" group-title="🟩◆ GOLLER ⭕",21.11.2026 - Gençlerbirliği 1-0 Gaziantep FK
+https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_12_genc_gazi_12h_21kas_ip&secure=1
 #EXTINF:-1 tvg-id="1515835" tvg-logo="https://media02.tr.beinsports.com/img/highlights/1515835.jpg" group-title="🟩◆ GOLLER ⭕",08.11.2026 - Beşiktaş 3-0 Gençlerbirliği
 https://dt-switch.akamaized.net/api/er/Get?ai=636&ak=null&switch=beinsports&customerid=1&format=4&action=redirect&ar=ligtvcomtr_tauri_ozt_20262027_11_bjk_genc_8kas_ip&secure=1
 #EXTINF:-1 tvg-id="1515834" tvg-logo="https://media01.tr.beinsports.com/img/highlights/1515834.png" group-title="🟩◆ GOLLER ⭕",08.11.2026 - Corendon Alanyaspor 0-2 Trabzonspor
