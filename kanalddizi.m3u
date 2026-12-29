@@ -1,37 +1,46 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="TR: Daha 17 - 25. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Daha 17 - 25. Bölüm
+#EXTINF:-1 tvg-name="TR: Daha 17 - 31. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Daha 17 - 31. Bölüm
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://kanaldvod.duhnet.tv/hls/V/Bd/daha17_bolum_25/daha17_bolum_25.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TR: Daha 17 - 24. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Daha 17 - 24. Bölüm
+https://kanaldvod.duhnet.tv/hls/L/QB/doy31_blmoyun/doy31_blmoyun.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Daha 17 - 30. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Daha 17 - 30. Bölüm
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://kanaldvod.duhnet.tv/hls/I/z9/doy_bolum24/doy_bolum24.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TR: Daha 17 - 23. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Daha 17 - 23. Bölüm
+https://kanaldvod.duhnet.tv/hls/D/Du/doy_30blm_altbantli/doy_30blm_altbantli.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Daha 17 - 29. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a0b708b6857e013a393b8de.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Daha 17 - 29. Bölüm
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://kanaldvod.duhnet.tv/hls/E/Q1/daha17_23blm/daha17_23blm.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TR: Uzak Şehir - 73. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Uzak Şehir - 73. Bölüm
+https://kanaldvod.duhnet.tv/hls/n/gI/d17_bolum_29_rev/d17_bolum_29_rev.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Uzak Şehir - 79. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Uzak Şehir - 79. Bölüm
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://kanaldvod.duhnet.tv/hls/6/MV/us_73blm/us_73blm.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TR: Uzak Şehir - 72. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Uzak Şehir - 72. Bölüm
+https://kanaldvod.duhnet.tv/hls/P/kn/us_bolum_79/us_bolum_79.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Uzak Şehir - 78. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Uzak Şehir - 78. Bölüm
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://kanaldvod.duhnet.tv/hls/d/nL/us_72blm/us_72blm.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TR: Uzak Şehir - 71. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Uzak Şehir - 71. Bölüm
+https://kanaldvod.duhnet.tv/hls/b/ZW/us_78_rev/us_78_rev.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Uzak Şehir - 77. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a904307b91dc8a83ebb63fc.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Uzak Şehir - 77. Bölüm
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://kanaldvod.duhnet.tv/hls/B/sI/uzaksehir_bolum_71/uzaksehir_bolum_71.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TR: Haysiyet - 10. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a7c7e6a800655e3162c7e58.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Haysiyet - 10. Bölüm
+https://kanaldvod.duhnet.tv/hls/J/i_/us_bolum_77/us_bolum_77.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Haysiyet - 13. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a7c7e6a800655e3162c7e58.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Haysiyet - 13. Bölüm
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://kanaldvod.duhnet.tv/hls/N/49/haysiyet_bolum_10/haysiyet_bolum_10.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TR: Haysiyet - 9. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a7c7e6a800655e3162c7e58.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Haysiyet - 9. Bölüm
+https://kanaldvod.duhnet.tv/hls/s/iN/h13blm_final/h13blm_final.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Haysiyet - 12. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a7c7e6a800655e3162c7e58.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Haysiyet - 12. Bölüm
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://kanaldvod.duhnet.tv/hls/D/TI/h_9blm/h_9blm.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TR: Haysiyet - 8. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a7c7e6a800655e3162c7e58.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Haysiyet - 8. Bölüm
+https://kanaldvod.duhnet.tv/hls/4/CU/h_12blm/h_12blm.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Haysiyet - 11. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6a7c7e6a800655e3162c7e58.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Haysiyet - 11. Bölüm
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://kanaldvod.duhnet.tv/hls/t/gU/haysiyet_bolum_8/haysiyet_bolum_8.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TR: Güller ve Günahlar - 41. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Güller ve Günahlar - 41. Bölüm
+https://kanaldvod.duhnet.tv/hls/m/Pd/haysiyet_11_bolum/haysiyet_11_bolum.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Güller ve Günahlar - 47. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Güller ve Günahlar - 47. Bölüm
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://kanaldvod.duhnet.tv/hls/k/0G/gg_bolum_41/gg_bolum_41.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TR: Güller ve Günahlar - 40. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Güller ve Günahlar - 40. Bölüm
+https://kanaldvod.duhnet.tv/hls/8/xj/gg_47blm/gg_47blm.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Güller ve Günahlar - 46. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Güller ve Günahlar - 46. Bölüm
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://kanaldvod.duhnet.tv/hls/0/UY/gvg_bolum40/gvg_bolum40.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="TR: Güller ve Günahlar - 39. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Güller ve Günahlar - 39. Bölüm
+https://kanaldvod.duhnet.tv/hls/T/iA/gvg_46blm/gvg_46blm.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Güller ve Günahlar - 45. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/68cab7ffeb665959b9b4a895.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Güller ve Günahlar - 45. Bölüm
 #EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
-https://kanaldvod.duhnet.tv/hls/A/-O/gvg_39blm/gvg_39blm.smil/playlist.m3u8
+https://kanaldvod.duhnet.tv/hls/8/0Z/gg_bolum_45/gg_bolum_45.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Susuz Yaz - 4. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6afc2c468e6adc761812e17c.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Susuz Yaz - 4. Bölüm
+#EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
+https://kanaldvod.duhnet.tv/hls/X/Gy/sy_4blm/sy_4blm.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Susuz Yaz - 3. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6afc2c468e6adc761812e17c.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Susuz Yaz - 3. Bölüm
+#EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
+https://kanaldvod.duhnet.tv/hls/9/rN/sy_bolum_3/sy_bolum_3.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TR: Susuz Yaz - 2. Bölüm" tvg-logo="https://image.kanald.com.tr/i/kanald/100/1200x630/6afc2c468e6adc761812e17c.jpg" group-title="🟪◆  KANAL D DİZİ 📺⭕",TR: Susuz Yaz - 2. Bölüm
+#EXTVLCOPT:http-referrer=https://www.kanald.com.tr/
+https://kanaldvod.duhnet.tv/hls/C/Z8/susuzyaz_2blm/susuzyaz_2blm.smil/playlist.m3u8
